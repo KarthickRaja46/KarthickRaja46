@@ -69,7 +69,7 @@ CONTACT = {
     "headline": "Let's turn your data into decisions.",
     "sub": "Dashboards, SQL and Python. Reach out on LinkedIn or by email.",
     "buttons": [  # (slug, label, detail, icon)
-        ("linkedin", "LinkedIn", "/in/karthick-raja", "in"),
+        ("linkedin", "LinkedIn", "/in/karthickrajal", "in"),
         ("email", "Email", "karthickraja232205@gmail.com", "mail"),
         ("email-careers", "Careers Email", "karthickrajacareer46@gmail.com", "mail"),
         ("portfolio", "Portfolio", "karthickraja.page", "globe"),
