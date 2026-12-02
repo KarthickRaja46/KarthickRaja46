@@ -32,9 +32,10 @@
 
 <a href="https://linkedin.com/in/karthick-raja/"><picture><source media="(prefers-color-scheme: light)" srcset="./cards/light/contact.svg"><img src="./cards/contact.svg" width="100%" alt="Let's turn your data into decisions. Reach out on LinkedIn or by email." /></picture></a>
 
-<a href="https://linkedin.com/in/karthick-raja/"><picture><source media="(prefers-color-scheme: light)" srcset="./cards/light/btn-linkedin.svg"><img src="./cards/btn-linkedin.svg" width="32.5%" alt="LinkedIn" /></picture></a>
-<a href="mailto:karthiikarthii46@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="./cards/light/btn-email.svg"><img src="./cards/btn-email.svg" width="32.5%" alt="Email" /></picture></a>
-<a href="https://karthickraja.page"><picture><source media="(prefers-color-scheme: light)" srcset="./cards/light/btn-portfolio.svg"><img src="./cards/btn-portfolio.svg" width="32.5%" alt="Portfolio" /></picture></a>
+<a href="https://linkedin.com/in/karthick-raja/"><picture><source media="(prefers-color-scheme: light)" srcset="./cards/light/btn-linkedin.svg"><img src="./cards/btn-linkedin.svg" width="49%" alt="LinkedIn" /></picture></a>
+<a href="mailto:karthickraja232205@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="./cards/light/btn-email.svg"><img src="./cards/btn-email.svg" width="49%" alt="Email: karthickraja232205@gmail.com" /></picture></a>
+<a href="mailto:karthickrajacareer46@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="./cards/light/btn-email-careers.svg"><img src="./cards/btn-email-careers.svg" width="49%" alt="Careers email: karthickrajacareer46@gmail.com" /></picture></a>
+<a href="https://karthickraja.page"><picture><source media="(prefers-color-scheme: light)" srcset="./cards/light/btn-portfolio.svg"><img src="./cards/btn-portfolio.svg" width="49%" alt="Portfolio" /></picture></a>
 
 </div>
 
